@@ -3,8 +3,8 @@
 자동차 보험 상품 관리 시스템 (Java 백엔드 + Next.js 프론트엔드)
 
 ---
-## 기능 요구사항 문서
-[요구사항 PDF](./docs/report.pdf)
+##  문서
+[기능요구사항 및 설계 문서 PDF](./docs/report.pdf)
 
 ## 실행 방법
 
